@@ -1,0 +1,36 @@
+text,label
+"Hey, my bank shows two identical payments from you on the 3rd. Can one be reversed?",billing
+"Our finance dept needs receipts for Q2, where do I download them?",billing
+"we downgraded to starter in june, why does the bill still say business price",billing
+"Is it possible to pay by bank transfer instead of card?",billing
+"You charged me after the free trial ended without any reminder email!",billing
+"Need the PO number added to future invoices please",billing
+"refund status? requested it 2 weeks ago, ticket #4421",billing
+"What happens to my bill if I add 5 more seats mid-cycle?",billing
+"Pressing save on a report gives a spinning wheel and nothing happens",technical_issue
+"API returns 429 even though we're way under our rate limit",technical_issue
+"Since yesterday the Android app crashes right after the splash screen",technical_issue
+"Calendar events show in the wrong time zone after the DST change",technical_issue
+"Our Zapier zap stopped triggering, logs show auth failures from your side",technical_issue
+"Attachments over a few MB just never finish uploading",technical_issue
+"The PDF export cuts off the last column of the table",technical_issue
+"Dark mode makes the text in tables unreadable (black on black)",technical_issue
+"Password reset email lands in spam and the link says invalid token",account_access
+"The new hire can't see the workspace even though I invited her yesterday",account_access
+"Keep getting 'session expired' every 2 minutes and logged out",account_access
+"Our Okta SAML integration fails with 'audience mismatch'",account_access
+"I want to switch the login email from my personal gmail to my work address",account_access
+"Locked out after phone was stolen, no backup codes",account_access
+"How do I remove a former employee's access right now?",account_access
+"Please close my account, I no longer need the service",account_access
+"Do you offer an on-premise version?",general_inquiry
+"Can you tell me if there's a student discount?",general_inquiry
+"What's the difference between Pro and Business features-wise?",general_inquiry
+"Do you have a status page I can subscribe to?",general_inquiry
+"Who should I contact about a partnership?",general_inquiry
+"Is there an SLA on the Enterprise tier?",general_inquiry
+"Love the product! Any plans for a Linux desktop app?",general_inquiry
+"Where are your servers located? We need EU hosting",general_inquiry
+"I was billed twice AND now I can't log in to check my invoices",billing
+"The export is broken and I want a refund for this month",billing
+"Can't log in to the API with my token, getting 401",technical_issue

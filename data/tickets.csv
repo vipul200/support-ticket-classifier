@@ -1,0 +1,481 @@
+text,label
+"I cancelled my Pro plan but you still billed me $1,200",billing
+Why is my invoice for October higher than usual? thx,billing
+Good morning. I lost access to the email address linked to my account thx,account_access
+"Hello team, Please delete my account and all associated data",account_access
+"hey, search returns no results even though the ticket exists thx",technical_issue
+"Good morning. I was charged $120 twice this month, please refund one of them Please help asap!",billing
+Good morning. What is your data retention policy?,general_inquiry
+"integration with Salesforce broke, getting 504 every time",technical_issue
+calendar shows a blank white screen on Chrome thx,technical_issue
+There is a charge of $49 on my statement I don't recognise thx,billing
+What is your data retention policy? Thanks.,general_inquiry
+"hey, the promo code BF2025 was not applied to my payment Thanks.",billing
+"Hi, How do I change the payment method on my Business subscription? thx",billing
+"my teammate was removed by mistake, how do we restore their access Regards, Sam",account_access
+"hey, calendar shows a blank white screen on Chrome Please help asap!",technical_issue
+URGENT: I changed my phone and the authenticator app no longer works,account_access
+URGEN:T I changed my phone and the authenticator app no longer works thx,account_access
+the promo code BF2025 was not applied to my payment Please help asap!,billing
+notifications are not being delivered since last month thx,technical_issue
+"invoice INV-2231 shows wrong company name, pls fix Regards, Sam",billing
+"Hi, Do you integrate with Jira?",general_inquiry
+"Hi, how can I add a new admin user to our workspace thx",account_access
+"Hello team, I changed my phone and the authenticator app no longer works Thanks.",account_access
+"I was charged $120 twice this month, please refund one of them",billing
+Good morning. I cancelled my Starter plan but you still billed me $9.99 thx,billing
+"URGENT: notifications are not being delivered since October Regards, Sam",technical_issue
+Please update the billing address and VAT number on my account,billing
+"hey, Why is my invoice for last month higher than usual?",billing
+"Good morning. invoice INV-9902 shows wrong company name, pls fix Regards, Sam",billing
+Uploads fail with timeout for files bigger than 50MB Plesae help asap!,technical_issue
+Good morning. Uploads fai lwith timeout for files bigger than 10MB Please help asap!,technical_issue
+"hey, Export to CSV produces an empty file Thanks.",technical_issue
+"Hi, I lost access to the email address linked to my account Please help asap!",account_access
+"login link expired immediately, cannot get into my account Regards, Sam",account_access
+Good morning. I changed my phone and the authenticator app no longer works Please help asap!,account_access
+The webhook is not firing when a new contact is created,technical_issue
+"My account got locked after too many attempts, please unlock Please help asap!",account_access
+"Hi, login link expired immediately, cannot get into my account",account_access
+Can I schedule a demo for my team next week?,general_inquiry
+"Hello team, I want a refund for the Pro upgrade, I clicked it by mistake",billing
+"Uploads fail with timeout for files bigger than 10MB Regards, Sam",technical_issue
+"hey, I changed my phone and the authenticator app no longer works Thanks.",account_access
+URGENT: What are your support hours on weekends? Thanks.,general_inquiry
+"hey, login link expired immediately, cannto get into my account",account_access
+"Hi, the promo code SPRING20 was not applied to my payment",billing
+Good morning. How many users are included in the Enterprise plan?,general_inquiry
+URGENT: How many users are included in the Business plan? Please help asap!,general_inquiry
+I lost access to the email address linked to my account,account_access
+URGENT: Is there a mobile app for Firefox?,general_inquiry
+Good morning. Uploads fail with timeou tfor files bigger than 1GB,technical_issue
+"Hi, Export to CSV produces an empty file Thanks.",technical_issue
+"hey, What is your data retention policy? Please help asap!",general_inquiry
+URGENT: Export to CSV produces an empty file Please help asap!,technical_issue
+URGENT: What is your data retention policy? thx,general_inquiry
+"My account got locked after too many attempts, please unlock",account_access
+"he,y I changed my phone and the authenticator app no longer works",account_access
+"Hello team, I can't log in, it says my password is incorrect but I just reset it Please help asap!",account_access
+I need to transfer account ownership to my cloleague,account_access
+"the dsahboard charts are not rendering, console says 500",technical_issue
+I changed my phone and the authenticator ap pno longer works,account_access
+"I need to transfer account ownership to my colleague Regards, Sam",account_access
+"hey, App is very slow since the last update, calendar takes forever to load Thanks.",technical_issue
+Good morning. Export to CSV produces an empty file,technical_issue
+Why is my invoice for October higher than usual? Please help asap!,billing
+Good morning. do you have a roadmap for anlaytics?,general_inquiry
+Can you send me a copy of my last invoice? I need it for reimbursement Please help asap!,billing
+"URGENT: I get a TypeError: undefined error when I call the API endpoint /v1/invoices Regards, Sam",technical_issue
+"Hello team, the promo code BF2025 was not applied to my payment Please help asap!",billing
+I changed my phone and the authenticator app no longer works Thanks.,account_access
+Do you integrate with Slack?,general_inquiry
+Good morning. analytics shows a blank white screen on Safari,technical_issue
+"Hi, I'd like to give some feedback about the new design Regard,s Sam",general_inquiry
+"Good morning. the dashboard charts are not rendering, console says ERR_CONN_RESET Thanks.",technical_issue
+Good morning. There is a charge of $120 on my statement I don't recognise,billing
+Uploads fail with timeout for files bgiger than 1GB Please help asap!,technical_issue
+There is a charge of EUR 30 on my statement I don't recognise,billing
+URGENT: Please update the billing address and VAT number on my account Thanks.,billing
+"hey, How do I change the payment method on my Starter subscription?",billing
+"Hi, Where can I find documentation about calendar? thx",general_inquiry
+Why is my invoice for October higher than usual?,billing
+I am not reeciving the 2FA code on my phone,account_access
+How do I change the payment method on my Pro subscription?,billing
+"hey, Do you have a Pro plan for non-profits?",general_inquiry
+search returns no results even though the order exists,technical_issue
+"Do you integrate with Salesforce? Regards, Sam",general_inquiry
+"App is very slow since the last update, calendar takes forever to load Thanks.",technical_issue
+"Hello team, how can I add a new admin user to our workspace Thanks.",account_access
+"URGENT: invoice INV-9902 shows wrong company name, pls fix Regards, Sam",billing
+URGENT: Please update the billing dadress and VAT number on my account,billing
+"hey, Why is my invoice for October higher than usual? Regards, Sam",billing
+"Hi, There is a charge of $1,200 on my statement I don't recognise",billing
+"Hello team, Is there a partner or reseller program?",general_inquiry
+"my teammate was rmeoved by mistake, how do we restore their access",account_access
+"hey, Can you send me a copy of my last invoice? I need it for accounting Please help asap!",billing
+"I can't log in, it says my password is incorrect but I just reset it",account_access
+The reports page keeps crashing with error ERR_CONN_RESET,technical_issue
+Please delete my account and all associated data thx,account_access
+how can I add a new admin user to our workspace,account_access
+Good morning. How do I reset my password? The reset email never arrives,account_access
+"hey, I changed my phone and the authenticator app no longer works thx",account_access
+"hey, My account got locked after too many attempts, please unlock",account_access
+Uploads fail with timeout for files bigger than 50MB,technical_issue
+"login link expired immediately, cannot get into my account thx",account_access
+"invoice #55120 shows wrong company name, pls fix",billing
+"Hello team, my teammate was removed by msitake, how do we restore their access",account_access
+URGENT: Can I schedule a demo for my team next week? Thanks.,general_inquiry
+How do I rseet my password? The reset email never arrives Please help asap!,account_access
+"Hello team, I am not receiving the 2FA code on my phone Please help asap!",account_access
+"hey,H ow many users are included in the Enterprise plan?",general_inquiry
+"I am not receiving the 2FA code on my phone Regards, Sam",account_access
+"Hello team, Export to CSV produces an empty file",technical_issue
+How many users are included in the Pro plan? Please help asap!,general_inquiry
+Can I schedule a demo for my team next week?,general_inquiry
+URGETN: How do I reset my password? The reset email never arrives,account_access
+SSO login with Okta redirects me back to the login page Please help asap!,account_access
+I'd like to give some feedback about the new design Please help asap!,general_inquiry
+Good morning. What is your data retention policy? thx,general_inquiry
+"Good morning. My account got locked after too many attempts, please unlock Thanks.",account_access
+"Hi, I can't log in, it says my password is incorrect but I just reset it Thanks.",account_access
+"Hi, I changed my phone and the authenticator app no longer works Thanks.",account_access
+"Hello team, My credit card was declined but I still see a pending charge of EUR 30",billing
+Good morning. Do you have a Business plan for non-profits? Please help asap!,general_inquiry
+"Hello team, the promo code SPRING20 was not applied to my payment Thanks.",billing
+do you have a roadmap for file viewer?,general_inquiry
+URGENT: do you have a roadmap for calendar? Please help asap!,general_inquiry
+"login link expired immediately, cannot get into my account Please help asap!",account_access
+"Hello team, do you have a roadmap for reports? thx",general_inquiry
+"Hi, do you have a roadmap for analytics?",general_inquiry
+The webhook is not firing when a new ticket is created,technical_issue
+"Hello team, Sync between mobile and desktop stopped wroking for calendar Please help asap!",technical_issue
+What are your support hours on weekends?,general_inquiry
+Good morning. The webhook is not fiirng when a new project is created thx,technical_issue
+I'd like to give some feedback about the new design,general_inquiry
+Good morning. What are your support hours on weekends?,general_inquiry
+search returns no results even though the project exists Thanks.,technical_issue
+the promo code SPRING20 was not applied to my payment,billing
+Good morning. Please update the billing address and VAT number on my account,billing
+"Hi, Sync between mobile and desktop stopped working for reports",technical_issue
+"Good morning. integration with Slack broke, getting 403 every time Regards, Sam",technical_issue
+"hey, There is  acharge of $49 on my statement I don't recognise",billing
+My credit card was declined bu tI still see a pending charge of $120,billing
+"my teammate was removed by mistake, how do we restore their access Thanks.",account_access
+I'd like to give some feedback about the new design,general_inquiry
+URGENT: Uploads fail with timeout for files bigger than 50MB,technical_issue
+URGENT: Uploads fail with timeout for files bigger than 50MB Please help asap!,technical_issue
+"Hello team, I lost access to the email address linked to my account thx",account_access
+"Hello team, Why is my invoice for October higher than usual? Thanks.",billing
+"hey, I cancelled my Starter plan but you still billed me $120 Regards, Sam",billing
+"hey, SSO login with Azure AD redirects me back to the login page thx",account_access
+Uploads fail with timeout for file sbigger than 1GB Thanks.,technical_issue
+There is a charge of $120 on my statement I don't recognise Thanks.,billing
+"URGENT: integration with HubSpot broke, getting 504 every time",technical_issue
+Can you send me a copy of my last invoice? I need it for reimbursement,billing
+"hey, Export to CSV produces an empty file",technical_issue
+Good morning. The webhook is not firing when a new order is created,technical_issue
+Can I schedule a demo for my team next week? thx,general_inquiry
+Export to CSV produces an epmty file,technical_issue
+"Hello team, Please update the billing address and VAT unmber on my account Please help asap!",billing
+"Hi, Please update the billin gaddress and VAT number on my account",billing
+"URGENT: login link expired immediately, cannot get into my account",account_access
+"Hi, The file viewer page keeps crashing with error 500 Regards, Sam",technical_issue
+"URGENT: I can't log in, it says my password is incorrect butI  just reset it Please help asap!",account_access
+"hey, How many users are included in the Starter plan? thx",general_inquiry
+"My credit card was declined but I still see a pending charge of EUR 30 Regards, Sam",billing
+How do I reset my password? The reset email never arrives thx,account_access
+"login link expired immediately, cannot get into my account Regards, Sam",account_access
+"URGENT: What are your support hours on weekends? Regards, Sam",general_inquiry
+URGENT: Export to CSV produces an empty file Thanks.,technical_issue
+"How many users are included in the Starter plan? Regards, Sam",general_inquiry
+do you offer annual billing discount for the Business tier? Please help aasp!,billing
+What is yoru data retention policy? thx,general_inquiry
+Good morning. Can you send me a copy of my last invoice? I need it for reimbursement Thanks.,billing
+"Hi, Are you GDPR compliant and where is data hosted? thx",general_inquiry
+"Hi, I was charged EUR 30 twice this month, please refund one of them Regards, Sam",billing
+"Hello team, I want a refund for the Starter upgrade, I clicked it by mistake thx",billing
+"URGENT: my teammate was removed by mistake, how do we restore their access",account_access
+"Hi, search returns no results even though the order exists",technical_issue
+"integration with HubSpot broke, getting 403 every time",technical_issue
+The calendar page keeps crashing with error TypeError: undefined,technical_issue
+"hey, the promo code BF2025 was not applied to my payment",billing
+URGENT: What is your data retention policy?,general_inquiry
+There is a charge of $12 0on my statement I don't recognise Please help asap!,billing
+"Hi, App is very slow since the last update, billing history takes forever to load Thanks.",technical_issue
+"URGENT: Please delete my account and all associated data Regards, Sam",account_access
+"Hi, I can't log in, it says my password is incorrect but I just reset it Regards, Sam",account_access
+URGENT: My credit card was declined but I still see a pending charge of $9.99,billing
+"I can't log in, it says my password is incorrect but I just reset it Thanks.",account_access
+"Hello team, Where can I fidn documentation about billing history? thx",general_inquiry
+"Hi, How many users are included in the Starter plan?",general_inquiry
+"Good morning. Are you GDPR compliant nad where is data hosted? Regards, Sam",general_inquiry
+"Hi, Is there a partner or reseller program? Please help asap!",general_inquiry
+"Hello team, I was charged $49 twice this month, please refund one of them thx",billing
+"hey, What are your support hours on weekends?",general_inquiry
+"inetgration with Slack broke, getting 504 every time",technical_issue
+"hey, The billing history page keeps crashing with error 504 Regards, Sam",technical_issue
+do you have a roadmap for billing history?,general_inquiry
+How do  Ichange the payment method on my Pro subscription?,billing
+Are you GDPR compliant and where is data hosted?,general_inquiry
+Good morning. I changed my phone and the authenticator app no longer works thx,account_access
+"Hi, Export to CVS produces an empty file Thanks.",technical_issue
+Do you integrate with Salesforce? Please help asap!,general_inquiry
+URGENT: Are you GDPR compliant and where is data hosted? thx,general_inquiry
+"Hi, yM credit card was declined but I still see a pending charge of EUR 30 thx",billing
+the promo code WELCOME10 was not applied to m ypayment,billing
+"Hello team, I need to transfer account ownership to my colleague",account_access
+"Hello team, How do I change the payment method on my Pro subscription?",billing
+"hey, my teammate was removed by mistake, how do we restore their access",account_access
+URGENT: How do I change the payment method on my Starter subscription? thx,billing
+Can you send me a copy of my last invoice? I need it for accounting thx,billing
+"Hello team, Please update the billing address and VAT number on my account thx",billing
+"Hello team, notifications are not being delivered since March Thanks.",technical_issue
+"Hi, I'd like to give some feedbacka bout the new design",general_inquiry
+How many users are included in the Business plan?,general_inquiry
+"I was charged $9.99 twice this month, please refund one of them",billing
+Is there a partner or reseller program? Thanks.,general_inquiry
+Is there a mobile app for Firefox?,general_inquiry
+"Hello team, aCn I schedule a demo for my team next week? Regards, Sam",general_inquiry
+"Good morning. Are oyu GDPR compliant and where is data hosted? Regards, Sam",general_inquiry
+Good morning. Export to CSV produce san empty file thx,technical_issue
+"URGENT: App is very slow since the last update, billing history takes forever to load",technical_issue
+"I was charged $1,200 twice this month, please refund one of them Regards, Sam",billing
+"My credit card was declined but I still see a pending charge of $1,200 Please help aasp!",billing
+My credit card was declined but I still seea  pending charge of $120 Thanks.,billing
+I cancelled my Starter plan but you still billed me EUR 30 Thanks.,billing
+URGEN:T Uploads fail with timeout for files bigger than 50MB thx,technical_issue
+Good morning. How do I chang ethe payment method on my Starter subscription?,billing
+Good morning. billing history shows a blank white screen on Safari,technical_issue
+"Good morning. I was charged $1,200 twice this month, please refund one of them Please help asap!",billing
+Good morning. Sync between mobile and desktop stopped working for analytics Thanks.,technical_issue
+"Helol team, search returns no results even though the ticket exists",technical_issue
+"login link expired immediately, cannot get into my account Thanks.",account_access
+"Hello team, Export to CSV produces an empty file",technical_issue
+"Hi, I lost access to the email address linked to my account",account_access
+Good morning. Is there a partner or reseller program?,general_inquiry
+"hey, What are your support hours on weekends? Please help asap!",general_inquiry
+"Hi, How do I change the payment method on my Pro subscription? Please help asap!",billing
+URGENT: I get a 403 error when I call the API endpoint /v1/invoices,technical_issue
+"URGENT: ivnoice #55120 shows wrong company name, pls fix Please help asap!",billing
+The webhook is not firing when a new order is created,technical_issue
+"hey, I need to transfer account ownership to my colleague Please help asap!",account_access
+"the dashboard charts are not rendering, console says ERR_CONN_RESET thx",technical_issue
+"URGENT: My account got locked after too many attempts, please unlock",account_access
+Good mornin.g I changed my phone and the authenticator app no longer works,account_access
+URGENT: I cancelled my Enterprise plan but you still billed me $120,billing
+Why is my invoice for October higher than usual?,billing
+"hey, What are your support hours on weekends? Please help asap!",general_inquiry
+"Hell oteam, What is your data retention policy? Thanks.",general_inquiry
+"Good morning. App is very slow since the last update, billing history takes forever to load",technical_issue
+"hey, What is your data retention policy? Regards, Sam",general_inquiry
+"Good morning. login link expired immediately, cannot get into my account Thanks.",account_access
+"hey, Can I schedule a demo for my team next week?",general_inquiry
+How do I reset my password? The reset email never arrives,account_access
+"Hello team, What is your data retention policy? Please help asap!",general_inquiry
+"Hi, How do I change the payment method on my Business subscription? Regards, Sam",billing
+Good morning. Export to CSV produces an empty file,technical_issue
+"hey, Export to CSV produces an empty file",technical_issue
+"URGENT: There is a charge of $1,200 on my statement I don't recognise thx",billing
+"Hello team, Is there a partner or reseller program?",general_inquiry
+"Hi, The reoprts page keeps crashing with error 403 thx",technical_issue
+"URGENT: the dashboard charts are not rendering, console says 500 thx",technical_issue
+Please delete my account and all associated data Thanks.,account_access
+"How many users are included in the Starter plan? Regards, Sam",general_inquiry
+Please delete my account and all associated data,account_access
+I'd like to give some feedback about the new design Pleaseh elp asap!,general_inquiry
+"My account got locked after too many attempts, please unlock thx",account_access
+"my teammat ewas removed by mistake, how do we restore their access Thanks.",account_access
+How do I reset my password? The reset email never arrives,account_access
+"Hi, There is a charge of $1,200 on my statement I don't recognise Thanks.",billing
+I lost access to the email address linked to my account,account_access
+"My account got locked after too many attempts, please unlock",account_access
+"Good morning. invoice INV-2231 shows wrong company name, pls fix thx",billing
+SSO login with Azure AD redirects me back to the login page thx,account_access
+URGENT: Is there a partner or reseller program?,general_inquiry
+Do you integrate with Salesforce?,general_inquiry
+"hey, Is there a mobile app for Android? Thanks.",general_inquiry
+"Hello team, the dashboard charts are not rendering, console says TypeError: undefined",technical_issue
+"Hi, I am not receiving the 2FA code on my phone Thanks.",account_access
+I need to transfer account ownership to my colleague thx,account_access
+URGENT: Is there a mobile app for Android? Please help asap!,general_inquiry
+URGENT: Where can I find documentation about billing history? thx,general_inquiry
+I lost access to the email address linked to my account,account_access
+URGENT: I changed my phone and the authenticator app no longer works Thanks.,account_access
+Good morning. Export to CSV produces an empty file,technical_issue
+"Hello team, the promo code WELCOME10 was not applied to my payment Regards, Sam",billing
+"What are your support hours on weekends? Regards, Sam",general_inquiry
+URGENT: Export to CSV produces an empty file,technical_issue
+"notifications are not being delivered since last month Regards, Sam",technical_issue
+"hey, App is very slow since the last update, calendar takes forever to load Please help asap!",technical_issue
+"hey, Is there a mobile app for iPad?",general_inquiry
+do you have a roadmap for billing history? thx,general_inquiry
+URGENT: Can you send me a copy of my last invoice? I need it for accounting Please help asap!,billing
+"Can I schedule a demo for my team next week? Regards, Sam",general_inquiry
+"hey, The webhook is not firing when a new ticket is created",technical_issue
+Export to CSV produces an empty file,technical_issue
+"Good morning. I get a 500 error when I call the API endpoint /v1/invoices Regards, Sam",technical_issue
+URGENT: I lost access to the email address linked to my account,account_access
+"Good morning. login link expired immediately, cannot get into my account Regards, Sam",account_access
+URGENT: search returns no results even though the order exists,technical_issue
+"hey, do you have a roadmap for analytics? thx",general_inquiry
+"invoice INV-9902 shows wrong company name, pls fix Regards, Sam",billing
+"Hi, Aer you GDPR compliant and where is data hosted?",general_inquiry
+"hey, What are your support hours on weekends?",general_inquiry
+"hey, How do I reset my password? The reset email never arrives",account_access
+"hey, I was charged $49 twice this month, please refund one of them",billing
+The billing history page keeps crashing with error 504 Thanks.,technical_issue
+I get a 403 error when I call the API endpoint /v1/users Please help asap!,technical_issue
+Can you send mea  copy of my last invoice? I need it for reimbursement thx,billing
+"Good morning. Sync between mboile and desktop stopped working for calendar Regards, Sam",technical_issue
+"Hello team, do you offer annual billing discount for the Starter tier? Please help asap!",billing
+"Hello team, I changed my phone and the authenticator app no longer works thx",account_access
+"Are you GDPR compliant and where is data hosted? Regards, Sam",general_inquiry
+"I was charged $120 twice this month, please refund one of them thx",billing
+"URGENT: login link expired immediately, cannot get into my account thx",account_access
+Please update the billing address and VAT number on my account,billing
+Good morning. Can you send me a copy of my last invoice? I need it fro my tax return Please help asap!,billing
+do you have a roadmap for calendar?,general_inquiry
+The billing history page keeps crashing with error 403 thx,technical_issue
+"do you offer annual billing discount for the Enterprise tier? Regards, Sam",billing
+Where can I find docuemntation about reports?,general_inquiry
+"Good morning. the dashboard charts are not rendering, console says 500 thx",technical_issue
+Is there a partner or reseller program? thx,general_inquiry
+"hey, Do you integrate with Salesforce? Please help asap!",general_inquiry
+"URGENT: invoice #55120 shows wrong company name, pls fix",billing
+search returns no results even though the ticket exists Please help asap!,technical_issue
+Why is my invoice for October higher than usual? thx,billing
+URGENT: The analytics page keeps crashing with error 500,technical_issue
+Good morning. Sync between mobile and desktop stopped working for reports,technical_issue
+Are you GDPR compliant and where is data hosted?,general_inquiry
+"hey, invoice #55120 shows wron gcompany name, pls fix Regards, Sam",billing
+"Good morning. the dashboard charts are not erndering, console says 403",technical_issue
+URGENT: I ened to transfer account ownership to my colleague,account_access
+"the dashboard charts are not rendering, console says 403 Regards, Sam",technical_issue
+"login link expired immediately, cannot get into my accoun tRegards, Sam",account_access
+"Hi, Sync between mobile and desktop stopped working for calendar",technical_issue
+"Hello team, search returns no results even though the order exists",technical_issue
+"Are you GDPR compliant and where is data hosted? Regards, Sam",general_inquiry
+"Hello team, Is there  amobile app for iPad?",general_inquiry
+"hey, How do I change the payment method on my Starter subscription? Please help asap!",billing
+"There is a charge of EUR 30 on my statement I don't recognise Regards, Sam",billing
+Can I schedule a demo for my team next week?,general_inquiry
+"hey, Sync between mobile and desktop stopped working for reports",technical_issue
+"Hi, I'd like to give some feedback about the new design",general_inquiry
+"invoice INV-9902 shows wrong company name, pls fix Please help asap!",billing
+Good morning. Can I schedule a demo for my team next week? Please help asap!,general_inquiry
+Good morning. file viewer shows a blank white screen on Safari Thansk.,technical_issue
+"hey ,Do you have a Business plan for non-profits? thx",general_inquiry
+Good morning. How many users are included in the Pro plan?,general_inquiry
+"Hello team, I need to transfer account ownership to my colleague Regards, Sam",account_access
+"Hi, I lost access to the email address linked to my account",account_access
+"Hello team, What are your support hours on weekends? Thanks.",general_inquiry
+calendar shows a blank white screen on Android,technical_issue
+"hey, search returns no results even though the project exists Regards, Sam",technical_issue
+Uploads fail with timeout for files bigger than 10MB,technical_issue
+"App is very slow since the last update, analytics takes forever to load Please help asap!",technical_issue
+Good morning. Are you GDPR compliant and where is data hosted?,general_inquiry
+"Hi, Export to CSV produces an empty file Please help asap!",technical_issue
+"My account got locked after too many attempts, please unlock",account_access
+"Hi, My account got locked after too many attempts, please unlock",account_access
+"Hello team, How do I change the payment method on my Strater subscription? thx",billing
+Please update the billing address and VAT number on my account,billing
+"hey, The webhook is not firing when a new ticket is created Regards, Sam",technical_issue
+URGENT: The webhook is not firing when a new project is created,technical_issue
+"Hi, invoice #55120 shows wrong company name, pls fix Regards, Sam",billing
+do you have a roadmap for billing history?,general_inquiry
+"Hi, do you offer annual billing discount for the Starter tier? Please help asap!",billing
+"There is a charge of $1,200 on my statement I don't recognise Please help asap!",billing
+"login link expired immediately, cannot get into m yaccount",account_access
+"Hi, My credit card was declined but I still see a pending charge of $49 Please help asap!",billing
+"My account got locked after too many attempts, please unlock Please help asap!",account_access
+"hey, Uploads fail with timeout for files bigger than 50MB thx",technical_issue
+"Hello team, Sync between mobile and desktop stopped working for calendar Regards, Sam",technical_issue
+"hey, Can you send me a copy of my last invoice? In eed it for my tax return Please help asap!",billing
+"Good morning. invoice INV-9902 shows wrong company name, pls fix Please help asap!",billing
+how can I add a new admin user to our workspace Thanks.,account_access
+"Hello team, Do you have a Pro plan for non-profits? Thanks.",general_inquiry
+"My credit card was declined but I still see a pending charge of $120 Regards, Sam",billing
+Export to CSV produces an empty file thx,technical_issue
+Good morning. search returns no results even though the contact exists,technical_issue
+"Hello team, I was charged $120 twice this month, please refund one of them",billing
+Good morning. Is there a partner or reseller program?,general_inquiry
+Do you integrate with Jira?,general_inquiry
+SSO login with Azure AD redirects me back to the login page thx,account_access
+"the dashboard charts are not rendering, console says 504",technical_issue
+I need to transfer account ownership to my colleague,account_access
+do you offer annual billing discount for the Business tier?,billing
+"Hello team, Are you GDPR compliant and where is data hosted? Regards, Sam",general_inquiry
+Good morning. Sync between mobile and desktop stopped working for analytics,technical_issue
+What is your data retetnion policy?,general_inquiry
+I need to transfer account ownership to my oclleague Please help asap!,account_access
+the promo code BF2025 was not applied to my payment,billing
+"Good morning. do you have a roadmap for file viewer? Regards, Sam",general_inquiry
+"Hello team, There is a charge of $49 on my statement I don't recognise thx",billing
+URGENT: Can I schedule ad emo for my team next week? Thanks.,general_inquiry
+"hey, I am not receiving the 2FA code on my phone",account_access
+"Hi, I cancelled my Business plan but you still billed me $49",billing
+Please delete my account and all associated data Thanks.,account_access
+"Hello team, Are you GDPR compliant and where is data hosted?",general_inquiry
+Do you have a Business plan for non-profits?,general_inquiry
+Good morning. do you offer annual billing discount for the Starter tier?,billing
+Good morning. Are you GDPR compliant and where is data hosted? Thanks.,general_inquiry
+"Hello team, There is a charge of EUR 30 on my statement I don't recognise",billing
+"Hi, The webhook is not firing when a new cnotact is created Thanks.",technical_issue
+"Hi, I am not receiving the 2FA code on my phone",account_access
+"Hello tema, the dashboard charts are not rendering, console says 403 thx",technical_issue
+Can you send me a copy of my last invoice? I need it for an audit,billing
+"hey, Why is my invoice for last month higher than usual? Please help asap!",billing
+"I can't log in, it says my password is incorrect but I just reset it Regards, Sam",account_access
+URGENT: What are your support hours on weekends?,general_inquiry
+Why is my invoice for October higher than usual? thx,billing
+"hey, Please delete my accoun tand all associated data Regards, Sam",account_access
+"Hello team, Please delete my account and all associated data",account_access
+"hey, Do you have a Business plan for non-profits? Regards, Sam",general_inquiry
+"Hi, Why is my invoice for January higher than usual? Thansk.",billing
+"Hi, my teammate was removed by mistake, how do we restore their access Please help asap!",account_access
+do you offer annual billing discount for the Business tier?,billing
+"hey, search returns no results even though the ticket exists thx",technical_issue
+"Hello team, do you have a roadmap for billing history?",general_inquiry
+"login link expired immediately, cannot get into my account Please help asap!",account_access
+What is your data retention policy?,general_inquiry
+"hey, How do I reset my password? The reset email never arrives thx",account_access
+"Hello team, Why is my invoice for March higher than usual? Regards, Sam",billing
+Is there a partner or reseller program? thx,general_inquiry
+I need to transfer account owenrship to my colleague Thanks.,account_access
+I'd like to give some feedback about the new design Please help asap!,general_inquiry
+"URGENT: I can't log in, it says my password is incorrect but I just reset it",account_access
+"Hello team, Uploads fail with timeout for files bigger than 1GB thx",technical_issue
+"Hi, Are you GDPR compliant and where is data hosted? Please help asap!",general_inquiry
+"hey, I cancelled my Starter plan but you still billed me $1,200",billing
+"hey, I'd like to give some feedback about the new design",general_inquiry
+"hey, Please delete my account and all associated data",account_access
+How many users are included in the Enterprise plan? thx,general_inquiry
+"hey, Please delete my account and all associated data Thanks.",account_access
+"Hello team, Can I schedule a demo for my team next week?",general_inquiry
+"My account got locked after too many attempts, please unlock Regards, Sam",account_access
+URGENT: I am not receiving the 2FA code on m yphone Thanks.,account_access
+I am not receiving the 2FA code on my phone Thanks.,account_access
+"Hello team, Export to CSV produces an empty file",technical_issue
+"Hi, analytics shows a blank white screen on Firefox Regards, Sam",technical_issue
+Good morning. Please delete my account and all associated data Please help asap!,account_access
+Good morning. Ist here a partner or reseller program?,general_inquiry
+"hey, Uploads fail with tmieout for files bigger than 1GB",technical_issue
+"Hi, Please update the billing address and VATn umber on my account",billing
+"hey, My account got locked after too many attempts, please unlock Please help asap!",account_access
+"Hi, My credit card was declined but I still see a pending charge of EUR 30 Regards, Sam",billing
+"hey, Please update the billing address and VAT number on my account thx",billing
+"hey, the promo code SPRNIG20 was not applied to my payment Thanks.",billing
+I need to transfer account ownership to my colleague Please help asap!,account_access
+"Hello team, billing history shows a blank whites creen on iPad thx",technical_issue
+"H,i Export to CSV produces an empty file",technical_issue
+URGENT: how can I add a new admin user to our workspace,account_access
+Where can I find documentation about calendar?,general_inquiry
+"Hello team, How do I reset my password? The reset emai lnever arrives",account_access
+"hey, integration with Salesforce broke, getting 504 every time Thanks.",technical_issue
+"Hello team, What are your support hours on weekends?",general_inquiry
+URGENT: Do you have a Starter plan for non-profits?,general_inquiry
+Good morning. How many users are included in the Business plan?,general_inquiry
+"hey, How do I reset my password? The reset email never arrives",account_access
+I lost access ot the email address linked to my account,account_access
+Good morning. Export to CSV produces an empty file,technical_issue
+"My credit card was declined but I still seea  pending charge of $120 Regards, Sam",billing
+analytics shows a blank white screen no Safari,technical_issue
+"Hi, notifications are not being delivered since March thx",technical_issue
+"hey, I cancelled my Enterprise plan but you still billed me $120",billing
+"login link expired immediately, cannot get into my account thx",account_access
+"URGENT: I was charged $49 twice this month, please refund one of them thx",billing
+URGENT: Are you GDPR compilant and where is data hosted?,general_inquiry
+Good morning. I changed my phone and the authenticator app no logner works,account_access
+"Good morning. the dashboard charts are not rendering, console says 403 Regards, Sam",technical_issue
+"login link expired immediately, cannot get into my account Regards, Sam",account_access
+"hey, Uploads fail with timeout for files bigger than 10MB",technical_issue
+"How do I change the payment method on my Pro subscription? Regards, Sam",billing
+I need to transfer account ownership to my colleague thx,account_access
+URGENT: Is there a partnre or reseller program?,general_inquiry
+"My account got locked after too many attempts, please unlock Please help asap!",account_access
+Uploads fail with timeout for files bigger than 10MB Please help asap!,technical_issue
+Good morning. I get a ERR_CONN_RESET error when I call the API endpoint /v1/events,technical_issue
+URGENT: search returns no results even though the ticket exists thx,technical_issue
+URGENT: Can I schedule a demo for my team next week? Thanks.,general_inquiry
+reports shows a blank white screen on Chrome,technical_issue
+"hey, I get a 500 error when I call the API endpoint /v1/events",technical_issue
